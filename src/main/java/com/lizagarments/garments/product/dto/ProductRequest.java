@@ -29,6 +29,9 @@ public class ProductRequest {
     @Pattern(regexp = "^(NEW|USED|REFURBISHED)$", message = "must be NEW, USED, or REFURBISHED")
     private String condition;
 
+    @Size(max = 2048)
+    private String imageUrl;
+
     @NotNull
     private UUID categoryId;
 }

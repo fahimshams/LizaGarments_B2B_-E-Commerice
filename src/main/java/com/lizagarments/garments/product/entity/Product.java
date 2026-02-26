@@ -38,6 +38,9 @@ public class Product {
     @Column(name = "machine_condition", nullable = false)
     private String condition;
 
+    @Column
+    private String imageUrl;
+
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "category_id", nullable = false)
     private Category category;

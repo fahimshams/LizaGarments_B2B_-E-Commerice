@@ -15,6 +15,7 @@ public class ProductResponse {
     private BigDecimal price;
     private Integer stockQuantity;
     private String condition;
+    private String imageUrl;
     private UUID categoryId;
     private String categoryName;
     private boolean active;
